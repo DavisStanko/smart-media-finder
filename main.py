@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# Smart Media Finder: a Python GUI application for scraping media links using Selenium.
+# Copyright (C) 2026 Davis Stanko (https://davisstanko.com)
+# License: GPL-3.0-only (see LICENSE.md).
 """
 Web Media Scraper - Portfolio Project
 A GUI application for scraping media files from websites with customizable parameters.
